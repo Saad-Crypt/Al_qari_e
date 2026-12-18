@@ -26,6 +26,7 @@ jobs:
       - name: Générer le projet Android
         run: |
           npx cap add android
+          npx @capacitor/assets@3.0.5 generate --android
           npx cap sync android
 
       - name: Compiler l'APK
