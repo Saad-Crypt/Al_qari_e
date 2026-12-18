@@ -1,0 +1,6 @@
+{
+  "appId": "com.alqari.tilawa",
+  "appName": "تلاوة القرآن",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
